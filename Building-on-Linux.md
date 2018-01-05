@@ -28,7 +28,7 @@ First of all, you need to install dependencies of Zyn-Fusion.
 
 Following has been tested on fresh Ubuntu 16.04 (64-bit) install. Dependencies should suffice on other versions of Ubuntu and other deb-based distributions as well. If you use a different distribution you probably should search for similar packages for your distributions. 
 
-	$ sudo apt install build-essential git ruby libtool libmxml-dev automake cmake libfftw3-dev libjack-jackd2-dev liblo-dev libz-dev libasound2-dev mesa-common-dev libgl1-mesa-dev libglu1-mesa-dev libcairo2-dev libfontconfig1-dev bison
+	$ sudo apt-get install build-essential git ruby libtool libmxml-dev automake cmake libfftw3-dev libjack-jackd2-dev liblo-dev libz-dev libasound2-dev mesa-common-dev libgl1-mesa-dev libglu1-mesa-dev libcairo2-dev libfontconfig1-dev bison
 
 You might have some of these packages installed already.
 
