@@ -24,6 +24,9 @@ The building process should result in LV2 and VST version of Zyn-Fusion as well 
 Everything below should be done in your terminal emulator as a normal user (not as root).
 
 #### Dependencies
+
+**NOTE:** if you have `libfltk1.x` (or similar package) installed, see [this issue](https://github.com/zynaddsubfx/zyn-fusion-build/issues/3).
+
 First of all, you need to install dependencies of Zyn-Fusion.
 
 ##### Deb-based
@@ -36,7 +39,7 @@ Following was tested on fresh Ubuntu 16.04 (64-bit) install. Dependencies should
 
 Following was tested on fresh (2018-01-06) Arch Linux install. Dependencies should suffice on Arch derivatives.
 
-**NOTE:** Instead of last two packages other packages should be installed in some cases.
+Instead of last two packages other packages should be installed in some cases.
 
 	$ sudo pacman -S gcc ruby python pkg-config git make cmake automake autoconf bison libtool mxml liblo zlib fftw jack2 alsa-lib cairo glu mesa
 
