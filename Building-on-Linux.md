@@ -26,9 +26,19 @@ Everything below should be done in your terminal emulator as a normal user (not 
 #### Dependencies
 First of all, you need to install dependencies of Zyn-Fusion.
 
-Following was tested on fresh Ubuntu 16.04 (64-bit) install. Dependencies should suffice on other versions of Ubuntu and other deb-based distributions as well. If you use a different distribution, you probably should search for similar packages for it.
+##### Deb-based
 
-	$ sudo apt-get install build-essential git ruby libtool libmxml-dev automake cmake libfftw3-dev libjack-jackd2-dev liblo-dev libz-dev libasound2-dev mesa-common-dev libgl1-mesa-dev libglu1-mesa-dev libcairo2-dev libfontconfig1-dev bison
+Following was tested on fresh Ubuntu 16.04 (64-bit) install. Dependencies should suffice on other versions of Ubuntu and other deb-based distributions as well.
+
+	$ sudo apt-get install build-essential git ruby libtool libmxml-dev automake cmake libfftw3-dev libjack-jackd2-dev liblo-dev libz-dev libasound2-dev mesa-common-dev libgl1-mesa-dev libglu1-mesa-dev libcairo2-dev libfontconfig1-dev bison python
+
+##### Arch
+
+Following was tested on fresh (2018-01-06) Arch Linux install. Dependencies should suffice on Arch derivatives.
+
+**NOTE:** Instead of last two packages other packages should be installed in some cases.
+
+	$ sudo pacman -S gcc ruby python pkg-config git make cmake automake autoconf bison libtool mxml liblo zlib fftw jack2 alsa-lib cairo glu mesa
 
 You might have some of these packages already installed.
 
