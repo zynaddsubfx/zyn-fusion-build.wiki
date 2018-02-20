@@ -1,11 +1,11 @@
-**IMPORTANT:** not 100% accurate, e.g. assumes you use X11.
+**IMPORTANT:** this article is not 100% accurate, e.g. it assumes you use the X Window System.
 
-If you consider yourself confident enough (and use a deb-based distro with apt-get), you can proceed to TL;DR, otherwise [detailed instruction](#detailed-instruction) is probably what you should proceed to.
+If you consider yourself confident enough (and use a deb-based distro with apt-get), you can proceed to TL;DR, otherwise [the detailed instruction](#detailed-instruction) is probably what you should proceed to.
 
 ### Deb-based (Ubuntu, Debian, Mint..) TL;DR
-Following has been tested on fresh Ubuntu 16.04 (64-bit) install.
+The following has been tested on a fresh Ubuntu 16.04 (64-bit) install.
 
-**NOTE:** You should remove `zynaddsubfx ` (or similar) package before executing the last command if you have one installed.
+**NOTE:** If you have `zynaddsubfx` (or similar) package installed, you should remove it before executing the last command.
 
 	$ sudo apt-get install build-essential git ruby libtool libmxml-dev automake cmake libfftw3-dev libjack-jackd2-dev liblo-dev libz-dev libasound2-dev mesa-common-dev libgl1-mesa-dev libglu1-mesa-dev libcairo2-dev libfontconfig1-dev bison
 	$ git clone https://github.com/zynaddsubfx/zyn-fusion-build
@@ -16,9 +16,9 @@ Following has been tested on fresh Ubuntu 16.04 (64-bit) install.
 	$ sudo bash ./install-linux.sh
 
 
-**NOTE:** If you don't use [JACK](http://jackaudio.org/) and use ALSA, you can run software with `zynaddsubfx -O alsa`. Details in `zynaddsubfx -h`.
+**NOTE:** If you don't use [JACK](http://jackaudio.org/) and use ALSA, you can run the software with `zynaddsubfx -O alsa`. Details in the help message: `zynaddsubfx -h`.
 
-The building process should result in LV2 and VST version of Zyn-Fusion as well as standalone synth.
+After building and installing is done, there should be standalone, LV2 and VST versions of Zyn-Fusion on your Linux machine.
 
 ### 'Detailed' instruction:
 Everything below should be done in your terminal emulator as a normal user (not as root).
@@ -27,29 +27,27 @@ Everything below should be done in your terminal emulator as a normal user (not 
 
 **NOTE:** if you have `libfltk1.x` (or similar package) installed, see [this issue](https://github.com/zynaddsubfx/zyn-fusion-build/issues/3).
 
-First of all, you need to install dependencies of Zyn-Fusion.
+First of all, you will need to install the dependencies of Zyn-Fusion.
 
 ##### Deb-based
 
-Following was tested on fresh Ubuntu 16.04 (64-bit) install. Dependencies should suffice on other versions of Ubuntu and other deb-based distributions as well.
+Following was tested on a fresh Ubuntu 16.04 (64-bit) install. The dependencies should suffice on other versions of Ubuntu and other deb-based distributions as well.
 
 	$ sudo apt-get install build-essential git ruby libtool libmxml-dev automake cmake libfftw3-dev libjack-jackd2-dev liblo-dev libz-dev libasound2-dev mesa-common-dev libgl1-mesa-dev libglu1-mesa-dev libcairo2-dev libfontconfig1-dev bison python
 
 ##### Arch
 
-Following was tested on fresh (2018-01-06) Arch Linux install. Dependencies should suffice on Arch derivatives.
+The following was tested on a fresh (2018-01-06) Arch Linux install. The dependencies should suffice on Arch derivatives as well.
 
-Instead of last two packages other packages should be installed in some cases.
+Instead of the last two packages different packages should be installed in some cases.
 
 	$ sudo pacman -S gcc ruby python pkg-config git make cmake automake autoconf bison libtool mxml liblo zlib fftw jack2 alsa-lib cairo glu mesa
-
-You might have some of these packages already installed.
 
 [//]: # (TODO: other distributions)
 
 #### Cloning the repository
 
-To build the software, you need the build script, which is in this repository. To get, it `clone` the repository. After that, change your current directory to cloned repository's one.
+To build the software, you will need the build scripts, which are in this repository. To get, it `clone` the repository. After that, change your current directory to the cloned repository's one.
 
 	$ git clone https://github.com/zynaddsubfx/zyn-fusion-build
 	$ cd zyn-fusion-build
@@ -61,11 +59,11 @@ To execute the build script, which is written in Ruby programming language, exec
 	$ ruby build-linux.rb
 
 When finished, it should generate `demo` and `release` tarballs (archives) that contain Zyn-Fusion.
- 
-#### Installation
-**NOTE:** You should remove `zynaddsubfx ` (or similar) package if you have one installed before executing those commands.
 
-Unpack the tarball, change current directory to unpacked folder, execute `install-linux.sh` as a superuser, do what it asks for.
+#### Installation
+**NOTE:** If you have `zynaddsubfx` (or similar) package installed, you should remove it before executing the last command.
+
+Unpack the tarball, change your current directory to the unpacked folder, execute `install-linux.sh` as the superuser, do what it asks for.
 
 	$ tar -jxvf zyn-fusion-linux-64bit-3.0.3-patch1-release.tar.bz2
 	$ cd zyn-fusion
@@ -73,8 +71,9 @@ Unpack the tarball, change current directory to unpacked folder, execute `instal
 
 #### Using Zyn-Fusion
 
-You can use Zyn-Fusion in LV2-capable host, VST-capable host or run standalone version via:
+You can use Zyn-Fusion in a LV2-capable host, a VST-capable host or run a standalone version via:
 
 	$ zynaddsubfx
 
-**NOTE:** If you don't use [JACK](http://jackaudio.org/) and use ALSA, you can run software with `zynaddsubfx -O alsa`. Details in `zynaddsubfx -h`.
+
+**NOTE:** If you don't use [JACK](http://jackaudio.org/) and use ALSA, you can run the software with `zynaddsubfx -O alsa`. Details in the help message: `zynaddsubfx -h`.
