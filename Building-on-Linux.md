@@ -7,7 +7,7 @@ The following has been tested on a fresh Ubuntu 16.04 (64-bit) install.
 
 **NOTE:** If you have `zynaddsubfx` (or similar) package installed, you should remove it before executing the last command.
 
-	$ sudo apt-get install build-essential git ruby libtool libmxml-dev automake cmake libfftw3-dev libjack-jackd2-dev liblo-dev libz-dev libasound2-dev mesa-common-dev libgl1-mesa-dev libglu1-mesa-dev libcairo2-dev libfontconfig1-dev bison fluid
+	$ sudo apt-get install build-essential git ruby libtool libmxml-dev automake cmake libfftw3-dev libjack-jackd2-dev liblo-dev libz-dev libasound2-dev mesa-common-dev libgl1-mesa-dev libglu1-mesa-dev libcairo2-dev libfontconfig1-dev bison
 	$ git clone https://github.com/zynaddsubfx/zyn-fusion-build
 	$ cd zyn-fusion-build
 	$ ruby build-linux.rb
