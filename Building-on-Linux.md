@@ -7,13 +7,15 @@ The following has been tested on a fresh Ubuntu 16.04 (64-bit) install.
 
 **NOTE:** If you have `zynaddsubfx` (or similar) package installed, you should remove it before executing the last command.
 
-	$ sudo apt-get install build-essential git ruby libtool libmxml-dev automake cmake libfftw3-dev libjack-jackd2-dev liblo-dev libz-dev libasound2-dev mesa-common-dev libgl1-mesa-dev libglu1-mesa-dev libcairo2-dev libfontconfig1-dev bison fluid
+	$ sudo apt-get install build-essential git ruby libtool libmxml-dev automake cmake libfftw3-dev libjack-jackd2-dev liblo-dev libz-dev libasound2-dev mesa-common-dev libgl1-mesa-dev libglu1-mesa-dev libcairo2-dev libfontconfig1-dev bison
 	$ git clone https://github.com/zynaddsubfx/zyn-fusion-build
 	$ cd zyn-fusion-build
 	$ ruby build-linux.rb
 	$ tar -jxvf zyn-fusion-linux-64bit-3.0.3-patch1-release.tar.bz2
 	$ cd zyn-fusion
 	$ sudo bash ./install-linux.sh
+
+**NOTE:** If fltk is only partially installed on the system, 'fluid' may be assumed to be installed (though some distros separate it into a secondary package). It is important to note that FLTK is not used to build zyn-fusion, nor is FLTK a requirement to build.
 
 
 **NOTE:** If you don't use [JACK](http://jackaudio.org/) and use ALSA, you can run the software with `zynaddsubfx -O alsa`. Details in the help message: `zynaddsubfx -h`.
