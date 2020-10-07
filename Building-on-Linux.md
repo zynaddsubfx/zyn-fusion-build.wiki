@@ -43,7 +43,7 @@ The following was tested on a fresh (2018-01-06) Arch Linux install. The depende
 
 Instead of the last two packages different packages should be installed in some cases.
 
-	$ sudo pacman -S gcc ruby python pkg-config git make cmake automake autoconf bison libtool mxml liblo zlib fftw jack2 alsa-lib cairo glu mesa
+	$ sudo pacman -S gcc ruby python pkg-config git make cmake automake autoconf bison libtool mxml liblo zlib fftw jack2 alsa-lib cairo glu mesa rake
 
 #### RPM based
 
