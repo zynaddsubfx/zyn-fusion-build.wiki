@@ -47,9 +47,9 @@ Instead of the last two packages different packages should be installed in some 
 
 #### RPM based
 
-The following was tested on a Fedora 29. (Instead of the group @"C Development Tools and Libraries" you could install detailed packages `gcc`, `make` ... but the precise list is up to you.)
+The following was tested on a Fedora 29 and 33. (Instead of the group @"C Development Tools and Libraries" you could install detailed packages `gcc`, `make` ... but the precise list is up to you.)
 
-	$ sudo dnf install @"C Development Tools and Libraries" git ruby libtool mxml-devel automake cmake fftw-devel jack-audio-connection-kit-devel liblo-devel zlib-devel alsa-lib-devel  libX11-devel  mesa-libGL-devel cairo-devel fontconfig-devel python bison
+	$ sudo dnf install @"C Development Tools and Libraries" git ruby libtool mxml-devel automake cmake fftw-devel jack-audio-connection-kit-devel liblo-devel zlib-devel alsa-lib-devel  libX11-devel  mesa-libGL-devel cairo-devel fontconfig-devel python bison rubygem-rake
 
 [//]: # (TODO: other distributions)
 
