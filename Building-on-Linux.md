@@ -3,15 +3,15 @@
 If you consider yourself confident enough (and use a deb-based distro with apt-get), you can proceed to TL;DR, otherwise [the detailed instruction](#detailed-instruction) is probably what you should proceed to.
 
 ### Deb-based (Ubuntu, Debian, Mint..) TL;DR
-The following has been tested on a fresh Ubuntu 16.04 (64-bit) install.
+The following has been tested on a fresh Ubuntu 20.04 (64-bit) install.
 
 **NOTE:** If you have `zynaddsubfx` (or similar) package installed, you should remove it before executing the last command.
 
-	$ sudo apt-get install build-essential git ruby libtool libmxml-dev automake cmake libfftw3-dev libjack-jackd2-dev liblo-dev libz-dev libasound2-dev mesa-common-dev libgl1-mesa-dev libglu1-mesa-dev libcairo2-dev libfontconfig1-dev bison
+	$ sudo apt-get install build-essential git ruby libtool libmxml-dev automake cmake libfftw3-dev libjack-jackd2-dev liblo-dev libz-dev libasound2-dev mesa-common-dev libgl1-mesa-dev libglu1-mesa-dev libcairo2-dev libfontconfig1-dev bison libuv1 libuv1-dev
 	$ git clone https://github.com/zynaddsubfx/zyn-fusion-build
 	$ cd zyn-fusion-build
 	$ ruby build-linux.rb
-	$ tar -jxvf zyn-fusion-linux-64bit-3.0.3-patch1-release.tar.bz2
+	$ tar -jxvf zyn-fusion-linux-64bit-3.0.6-dev-release.tar.bz2
 	$ cd zyn-fusion
 	$ sudo bash ./install-linux.sh
 
@@ -33,9 +33,9 @@ First of all, you will need to install the dependencies of Zyn-Fusion.
 
 ##### Deb-based
 
-Following was tested on a fresh Ubuntu 16.04 (64-bit) install. The dependencies should suffice on other versions of Ubuntu and other deb-based distributions as well.
+Following was tested on a fresh Ubuntu 20.04 (64-bit) install. The dependencies should suffice on other versions of Ubuntu and other deb-based distributions as well.
 
-	$ sudo apt-get install build-essential git ruby libtool libmxml-dev automake cmake libfftw3-dev libjack-jackd2-dev liblo-dev libz-dev libasound2-dev mesa-common-dev libgl1-mesa-dev libglu1-mesa-dev libcairo2-dev libfontconfig1-dev bison python
+	$ sudo apt-get install build-essential git ruby libtool libmxml-dev automake cmake libfftw3-dev libjack-jackd2-dev liblo-dev libz-dev libasound2-dev mesa-common-dev libgl1-mesa-dev libglu1-mesa-dev libcairo2-dev libfontconfig1-dev bison python libuv1 libuv1-dev
 
 ##### Arch
 
@@ -73,7 +73,7 @@ When finished, it should generate `demo` and `release` tarballs (archives) that 
 
 Unpack the tarball, change your current directory to the unpacked folder, execute `install-linux.sh` as the superuser, do what it asks for.
 
-	$ tar -jxvf zyn-fusion-linux-64bit-3.0.3-patch1-release.tar.bz2
+	$ tar -jxvf zyn-fusion-linux-64bit-3.0.6-dev-release.tar.bz2
 	$ cd zyn-fusion
 	$ sudo bash ./install-linux.sh
 
